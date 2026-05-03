@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PolicyMicroService.API/PolicyMicroService.API.csproj" />
+  <Project Path="PolicyMicroService.Application/PolicyMicroService.Application.csproj" />
+  <Project Path="PolicyMicroService.Domain/PolicyMicroService.Domain.csproj" />
+  <Project Path="PolicyMicroService.Infrastructure/PolicyMicroService.Infrastructure.csproj" />
+</Solution>

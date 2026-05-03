@@ -1,0 +1,6 @@
+@PolicyMicroService.API_HostAddress = http://localhost:5012
+
+GET {{PolicyMicroService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
